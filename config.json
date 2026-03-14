@@ -1,0 +1,19 @@
+{
+  "feeds": [
+    "https://techcrunch.com/feed/",
+    "https://www.theverge.com/rss/index.xml",
+    "http://feeds.arstechnica.com/arstechnica/index",
+    "https://www.wired.com/feed/rss",
+    "https://news.ycombinator.com/rss",
+    "https://venturebeat.com/feed/",
+    "https://www.engadget.com/rss.xml"
+  ],
+  "podcast_settings": {
+    "title": "Daily Tech News Executive Summary",
+    "description": "Daily tech news stories from the last 24 hours with implications.",
+    "author": "Tech News Bot",
+    "voice": "alloy",
+    "stories_count": 8,
+    "publish_time_pt": "15:00"
+  }
+}
