@@ -1,0 +1,8 @@
+feedparser
+trafilatura
+google-generativeai
+openai
+pydub
+python-dotenv
+requests
+lxml
